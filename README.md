@@ -29,6 +29,15 @@
 <table>
 <tr>
 <td align="center" width="33%">
+<a href="https://www.youtube.com/watch?v=MYMNTd8mv90">
+<img src="https://img.youtube.com/vi/MYMNTd8mv90/mqdefault.jpg" alt="Nix y Flakes: entornos reproducibles sin contenedores" width="280"/>
+</a>
+<br/>
+<a href="https://www.youtube.com/watch?v=MYMNTd8mv90"><strong>Nix y Flakes: entornos reproducibles sin contenedores</strong></a>
+<br/>
+<sub>📅 2 de diciembre de 2026</sub>
+</td>
+<td align="center" width="33%">
 <a href="https://www.youtube.com/shorts/SMVIAMCYl0Y">
 <img src="https://img.youtube.com/vi/SMVIAMCYl0Y/mqdefault.jpg" alt="El diseño se me da regular… así que mi agente me hizo bocetos (Impeccable)" width="280"/>
 </a>
@@ -45,15 +54,6 @@
 <a href="https://www.youtube.com/watch?v=Q0YIl3e4RYc"><strong>Computer Use vs. Browser Use en GitHub Copilot: ¿cuál usar?</strong></a>
 <br/>
 <sub>📅 25 de noviembre de 2026</sub>
-</td>
-<td align="center" width="33%">
-<a href="https://www.youtube.com/shorts/iFgaA5w5Zks">
-<img src="https://img.youtube.com/vi/iFgaA5w5Zks/mqdefault.jpg" alt="Agentic Engineering, Software Factory, Dark Factory… ¿te pierdes? 🪜" width="280"/>
-</a>
-<br/>
-<a href="https://www.youtube.com/shorts/iFgaA5w5Zks"><strong>Agentic Engineering, Software Factory, Dark Factory… ¿te pierdes? 🪜</strong></a>
-<br/>
-<sub>📅 20 de noviembre de 2026</sub>
 </td>
 </tr>
 </table>
