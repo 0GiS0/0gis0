@@ -1,5 +1,12 @@
 [
   {
+    "title": "Entornos reproducibles con Nix y Flakes (sin contenedores)",
+    "link": "https://www.returngis.net/2026/12/entornos-reproducibles-con-nix-y-flakes-sin-contenedores/",
+    "publishDate": "2 de diciembre de 2026",
+    "description": "¡Hola, developer! 👋🏻 Últimamente, por diferentes motivos, estoy utilizando mucho, mucho, mucho Nix y sus Flakes. Me gustan los Dev Containers, pero necesitan un motor de contenedores corriendo en tu máquina, y no siempre puedes o quieres tenerlo. Con un flake defino en un archivo qué herramientas necesita un proyecto, y con qué versiones exactas, y al entrar en su carpeta tengo justo ese entorno:... \nLeer\nLa entrada Entornos reproducibles con Nix y Flakes (sin contenedores) se publicó primero en return(GiS);.",
+    "thumbnail": "https://www.returngis.net/wp-content/uploads/2026/11/Entornos-reproducibles-con-Nix-y-Flakes-scaled.png"
+  },
+  {
     "title": "Cambia de carpeta y deja que direnv cambie el contexto por ti",
     "link": "https://www.returngis.net/2026/11/cambia-de-carpeta-y-deja-que-direnv-cambie-el-contexto-por-ti/",
     "publishDate": "20 de noviembre de 2026",
@@ -12,12 +19,5 @@
     "publishDate": "15 de noviembre de 2026",
     "description": "¡Hola developer 👋🏻! En el vídeo No desarrolles con coding agents sin estos pasos te conté los pasos que sigo cuando trabajo con agentes. Y al final, como bonus, te enseñé el AGENTS.md que tengo a nivel de usuario, y varios me habéis pedido que lo comparta 🥲 Así que en este artículo te explico qué hace cada parte y por qué la tengo. No... \nLeer\nLa entrada Un AGENTS.md global para dominarlos a todos se publicó primero en return(GiS);.",
     "thumbnail": "https://www.returngis.net/wp-content/uploads/2026/11/Un-AGENTS.md-global-para-dominarlos-a-todos-scaled.png"
-  },
-  {
-    "title": "Cómo quitar el eco de la voz de tus vídeos con IA (gratis y en local)",
-    "link": "https://www.returngis.net/2026/10/como-quitar-el-eco-de-la-voz-de-tus-videos-con-ia-gratis-y-en-local/",
-    "publishDate": "24 de octubre de 2026",
-    "description": "¡Hola developer 👋🏻! Estos días estoy sacando shorts de vídeos antiguos de mi canal y me he encontrado con un problema: en los vídeos de 2024 mi voz tiene muchísimo eco… acabábamos de mudarnos y la habitación estaba prácticamente sin nada. En este artículo te cuento cómo lo he limpiado con IA, gratis y en local, con una herramienta open source llamada DeepFilterNet. Funciona igual... \nLeer\nLa entrada Cómo quitar el eco de la voz de tus vídeos con IA (gratis y en local) se publicó primero en return(GiS);.",
-    "thumbnail": "https://www.returngis.net/wp-content/uploads/2026/10/Adios-al-eco-con-IA-en-local-y-gratis-scaled.png"
   }
 ]

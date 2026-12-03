@@ -71,6 +71,15 @@
 <table>
 <tr>
 <td align="center" width="33%">
+<a href="https://www.returngis.net/2026/12/entornos-reproducibles-con-nix-y-flakes-sin-contenedores/">
+<img src="https://www.returngis.net/wp-content/uploads/2026/11/Entornos-reproducibles-con-Nix-y-Flakes-scaled.png" alt="Entornos reproducibles con Nix y Flakes (sin contenedores)" width="280" height="158"/>
+</a>
+<br/>
+<a href="https://www.returngis.net/2026/12/entornos-reproducibles-con-nix-y-flakes-sin-contenedores/"><strong>Entornos reproducibles con Nix y Flakes (sin contenedores)</strong></a>
+<br/>
+<sub>📅 2 de diciembre de 2026</sub>
+</td>
+<td align="center" width="33%">
 <a href="https://www.returngis.net/2026/11/cambia-de-carpeta-y-deja-que-direnv-cambie-el-contexto-por-ti/">
 <img src="https://www.returngis.net/wp-content/uploads/2026/11/direnv-scaled.png" alt="Cambia de carpeta y deja que direnv cambie el contexto por ti" width="280" height="158"/>
 </a>
@@ -87,15 +96,6 @@
 <a href="https://www.returngis.net/2026/11/un-agents-md-global-para-dominarlos-a-todos/"><strong>Un AGENTS.md global para dominarlos a todos</strong></a>
 <br/>
 <sub>📅 15 de noviembre de 2026</sub>
-</td>
-<td align="center" width="33%">
-<a href="https://www.returngis.net/2026/10/como-quitar-el-eco-de-la-voz-de-tus-videos-con-ia-gratis-y-en-local/">
-<img src="https://www.returngis.net/wp-content/uploads/2026/10/Adios-al-eco-con-IA-en-local-y-gratis-scaled.png" alt="Cómo quitar el eco de la voz de tus vídeos con IA (gratis y en local)" width="280" height="158"/>
-</a>
-<br/>
-<a href="https://www.returngis.net/2026/10/como-quitar-el-eco-de-la-voz-de-tus-videos-con-ia-gratis-y-en-local/"><strong>Cómo quitar el eco de la voz de tus vídeos con IA (gratis y en local)</strong></a>
-<br/>
-<sub>📅 24 de octubre de 2026</sub>
 </td>
 </tr>
 </table>
