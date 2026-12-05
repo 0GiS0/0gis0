@@ -29,6 +29,15 @@
 <table>
 <tr>
 <td align="center" width="33%">
+<a href="https://www.youtube.com/shorts/uJeErICDQL4">
+<img src="https://img.youtube.com/vi/uJeErICDQL4/mqdefault.jpg" alt="¡Por fin! WhatsApp ya deja programar mensajes #shorts" width="280"/>
+</a>
+<br/>
+<a href="https://www.youtube.com/shorts/uJeErICDQL4"><strong>¡Por fin! WhatsApp ya deja programar mensajes #shorts</strong></a>
+<br/>
+<sub>📅 4 de diciembre de 2026</sub>
+</td>
+<td align="center" width="33%">
 <a href="https://www.youtube.com/watch?v=MYMNTd8mv90">
 <img src="https://img.youtube.com/vi/MYMNTd8mv90/mqdefault.jpg" alt="Nix y Flakes: entornos reproducibles sin contenedores" width="280"/>
 </a>
@@ -45,15 +54,6 @@
 <a href="https://www.youtube.com/shorts/SMVIAMCYl0Y"><strong>El diseño se me da regular… así que mi agente me hizo bocetos (Impeccable)</strong></a>
 <br/>
 <sub>📅 27 de noviembre de 2026</sub>
-</td>
-<td align="center" width="33%">
-<a href="https://www.youtube.com/watch?v=Q0YIl3e4RYc">
-<img src="https://img.youtube.com/vi/Q0YIl3e4RYc/mqdefault.jpg" alt="Computer Use vs. Browser Use en GitHub Copilot: ¿cuál usar?" width="280"/>
-</a>
-<br/>
-<a href="https://www.youtube.com/watch?v=Q0YIl3e4RYc"><strong>Computer Use vs. Browser Use en GitHub Copilot: ¿cuál usar?</strong></a>
-<br/>
-<sub>📅 25 de noviembre de 2026</sub>
 </td>
 </tr>
 </table>
