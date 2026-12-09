@@ -29,6 +29,15 @@
 <table>
 <tr>
 <td align="center" width="33%">
+<a href="https://www.youtube.com/watch?v=rG69bWsIL10">
+<img src="https://img.youtube.com/vi/rG69bWsIL10/mqdefault.jpg" alt="Archify: el secreto para entender código desconocido" width="280"/>
+</a>
+<br/>
+<a href="https://www.youtube.com/watch?v=rG69bWsIL10"><strong>Archify: el secreto para entender código desconocido</strong></a>
+<br/>
+<sub>📅 9 de diciembre de 2026</sub>
+</td>
+<td align="center" width="33%">
 <a href="https://www.youtube.com/shorts/uJeErICDQL4">
 <img src="https://img.youtube.com/vi/uJeErICDQL4/mqdefault.jpg" alt="¡Por fin! WhatsApp ya deja programar mensajes #shorts" width="280"/>
 </a>
@@ -45,15 +54,6 @@
 <a href="https://www.youtube.com/watch?v=MYMNTd8mv90"><strong>Nix y Flakes: entornos reproducibles sin contenedores</strong></a>
 <br/>
 <sub>📅 2 de diciembre de 2026</sub>
-</td>
-<td align="center" width="33%">
-<a href="https://www.youtube.com/shorts/SMVIAMCYl0Y">
-<img src="https://img.youtube.com/vi/SMVIAMCYl0Y/mqdefault.jpg" alt="El diseño se me da regular… así que mi agente me hizo bocetos (Impeccable)" width="280"/>
-</a>
-<br/>
-<a href="https://www.youtube.com/shorts/SMVIAMCYl0Y"><strong>El diseño se me da regular… así que mi agente me hizo bocetos (Impeccable)</strong></a>
-<br/>
-<sub>📅 27 de noviembre de 2026</sub>
 </td>
 </tr>
 </table>
