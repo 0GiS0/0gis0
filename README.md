@@ -29,31 +29,31 @@
 <table>
 <tr>
 <td align="center" width="33%">
-<a href="https://www.youtube.com/watch?v=rG69bWsIL10">
-<img src="https://img.youtube.com/vi/rG69bWsIL10/mqdefault.jpg" alt="Adiós al código sin documentar: así uso Archify con mis agentes" width="280"/>
+<a href="https://www.youtube.com/watch?v=14r28z6-8dY">
+<img src="https://img.youtube.com/vi/14r28z6-8dY/mqdefault.jpg" alt="Kubernetes Services explicado: ClusterIP, LoadBalancer y más" width="280"/>
 </a>
 <br/>
-<a href="https://www.youtube.com/watch?v=rG69bWsIL10"><strong>Adiós al código sin documentar: así uso Archify con mis agentes</strong></a>
+<a href="https://www.youtube.com/watch?v=14r28z6-8dY"><strong>Kubernetes Services explicado: ClusterIP, LoadBalancer y más</strong></a>
 <br/>
-<sub>📅 9 de diciembre de 2026</sub>
+<sub>📅 19 de agosto de 2026</sub>
 </td>
 <td align="center" width="33%">
-<a href="https://www.youtube.com/shorts/uJeErICDQL4">
-<img src="https://img.youtube.com/vi/uJeErICDQL4/mqdefault.jpg" alt="¡Por fin! WhatsApp ya deja programar mensajes #shorts" width="280"/>
+<a href="https://www.youtube.com/shorts/8ZnwxIBhCKo">
+<img src="https://img.youtube.com/vi/8ZnwxIBhCKo/mqdefault.jpg" alt="Los plugins de GitHub Copilot que usa el equipo de VS Code (gratis) #developertools #shorts" width="280"/>
 </a>
 <br/>
-<a href="https://www.youtube.com/shorts/uJeErICDQL4"><strong>¡Por fin! WhatsApp ya deja programar mensajes #shorts</strong></a>
+<a href="https://www.youtube.com/shorts/8ZnwxIBhCKo"><strong>Los plugins de GitHub Copilot que usa el equipo de VS Code (gratis) #developertools #shorts</strong></a>
 <br/>
-<sub>📅 4 de diciembre de 2026</sub>
+<sub>📅 14 de agosto de 2026</sub>
 </td>
 <td align="center" width="33%">
-<a href="https://www.youtube.com/watch?v=MYMNTd8mv90">
-<img src="https://img.youtube.com/vi/MYMNTd8mv90/mqdefault.jpg" alt="Nix y Flakes: entornos reproducibles sin contenedores" width="280"/>
+<a href="https://www.youtube.com/watch?v=xgmmfbDta4k">
+<img src="https://img.youtube.com/vi/xgmmfbDta4k/mqdefault.jpg" alt="¿Revisiones de código eternas? Prueba las Stacked PRs" width="280"/>
 </a>
 <br/>
-<a href="https://www.youtube.com/watch?v=MYMNTd8mv90"><strong>Nix y Flakes: entornos reproducibles sin contenedores</strong></a>
+<a href="https://www.youtube.com/watch?v=xgmmfbDta4k"><strong>¿Revisiones de código eternas? Prueba las Stacked PRs</strong></a>
 <br/>
-<sub>📅 2 de diciembre de 2026</sub>
+<sub>📅 12 de agosto de 2026</sub>
 </td>
 </tr>
 </table>
