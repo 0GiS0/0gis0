@@ -1,31 +1,10 @@
 #!/bin/bash
+set -e
 
-echo "🚀 Ejecutando actualización local del README..."
-echo ""
+npm run preview
 
-# Install dependencies if needed
-if [ ! -d "node_modules" ]; then
-    echo "📦 Instalando dependencias..."
-    npm install
-    echo ""
+diff_status=0
+git --no-pager diff --no-index -- README.md README-preview.md || diff_status=$?
+if [ "$diff_status" -gt 1 ]; then
+    exit "$diff_status"
 fi
-
-# Test feeds
-echo "🧪 Probando fuentes de contenido..."
-npm test
-echo ""
-
-# Generate README
-echo "📝 Generando README..."
-npm start
-echo ""
-
-# Show differences
-if command -v git &> /dev/null; then
-    echo "📊 Cambios detectados:"
-    git diff --no-index README.md README-preview.md || true
-    echo ""
-fi
-
-echo "✅ ¡Completado! Revisa el archivo README-preview.md para ver el resultado."
-echo "💡 Si te gusta el resultado, puedes copiar el contenido a README.md"

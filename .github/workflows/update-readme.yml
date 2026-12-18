@@ -2,9 +2,9 @@ name: '✨ Update README with latest content'
 
 on:
   schedule:
-    # Run every day at 10:30 AM Madrid time
-    - cron: '30 8 * * *' # 10:30 CEST (verano - UTC+2)
-    - cron: '30 9 * * *' # 10:30 CET (invierno - UTC+1)
+    # Once a day at 10:30 in Madrid (GitHub applies the timezone, so DST is handled)
+    - cron: '30 10 * * *'
+      timezone: 'Europe/Madrid'
   # Allow manual trigger
   workflow_dispatch:
   # Run on push to main branch for testing
@@ -14,24 +14,33 @@ on:
 permissions:
   contents: write
 
+# Never let two runs publish at the same time
+concurrency:
+  group: update-readme
+  cancel-in-progress: false
+
 jobs:
   update-readme:
+    name: 🏠 Refresh profile README
     runs-on: ubuntu-latest
     
     steps:
     - name: 🛎️ Checkout
       uses: actions/checkout@v7
       with:
-        fetch-depth: 0
+        ref: ${{ github.ref }}
     
     - name: 🟢 Setup Node.js
       uses: actions/setup-node@v7
       with:
-        node-version: '18'
+        node-version: '24'
         cache: 'npm'
     
     - name: 📦 Install dependencies
       run: npm ci
+
+    - name: 🧪 Run offline tests
+      run: npm test
     
     - name: 🚀 Update README
       run: npm start
@@ -39,10 +48,10 @@ jobs:
     - name: 📝 Check for changes
       id: verify-changed-files
       run: |
-        if [ -n "$(git status --porcelain -- README.md src/last-known-posts.json)" ]; then
-          echo "changed=true" >> $GITHUB_OUTPUT
+        if [ -n "$(git status --porcelain -- README.md src/last-known-posts.json src/last-known-videos.json)" ]; then
+          echo "changed=true" >> "$GITHUB_OUTPUT"
         else
-          echo "changed=false" >> $GITHUB_OUTPUT
+          echo "changed=false" >> "$GITHUB_OUTPUT"
         fi
     
     - name: 💾 Commit and push changes
@@ -50,7 +59,7 @@ jobs:
       run: |
         git config --local user.email "action@github.com"
         git config --local user.name "GitHub Action"
-        git add README.md src/last-known-posts.json
+        git add README.md src/last-known-posts.json src/last-known-videos.json
         git commit -m "🤖 Update README with latest content"
         git push
     

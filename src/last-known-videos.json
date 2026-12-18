@@ -1,26 +1,26 @@
 [
   {
-    "title": "Kubernetes Services explicado: ClusterIP, LoadBalancer y más",
-    "link": "https://www.youtube.com/watch?v=14r28z6-8dY",
-    "publishDate": "19 de agosto de 2026",
+    "title": "Así compruebo que mis skills funcionan: GitHub Copilot Evals",
+    "link": "https://www.youtube.com/watch?v=qbl-dhYA-sk",
+    "publishDate": "16 de diciembre de 2026",
     "description": "",
-    "thumbnail": "https://img.youtube.com/vi/14r28z6-8dY/mqdefault.jpg",
+    "thumbnail": "https://img.youtube.com/vi/qbl-dhYA-sk/mqdefault.jpg",
     "isShort": false
   },
   {
-    "title": "Los plugins de GitHub Copilot que usa el equipo de VS Code (gratis) #developertools #shorts",
-    "link": "https://www.youtube.com/shorts/8ZnwxIBhCKo",
-    "publishDate": "14 de agosto de 2026",
+    "title": "Adiós al código sin documentar: así uso Archify con mis agentes",
+    "link": "https://www.youtube.com/watch?v=rG69bWsIL10",
+    "publishDate": "9 de diciembre de 2026",
     "description": "",
-    "thumbnail": "https://img.youtube.com/vi/8ZnwxIBhCKo/mqdefault.jpg",
+    "thumbnail": "https://img.youtube.com/vi/rG69bWsIL10/mqdefault.jpg",
+    "isShort": false
+  },
+  {
+    "title": "¡Por fin! WhatsApp ya deja programar mensajes #shorts",
+    "link": "https://www.youtube.com/shorts/uJeErICDQL4",
+    "publishDate": "4 de diciembre de 2026",
+    "description": "",
+    "thumbnail": "https://img.youtube.com/vi/uJeErICDQL4/mqdefault.jpg",
     "isShort": true
-  },
-  {
-    "title": "¿Revisiones de código eternas? Prueba las Stacked PRs",
-    "link": "https://www.youtube.com/watch?v=xgmmfbDta4k",
-    "publishDate": "12 de agosto de 2026",
-    "description": "",
-    "thumbnail": "https://img.youtube.com/vi/xgmmfbDta4k/mqdefault.jpg",
-    "isShort": false
   }
 ]
