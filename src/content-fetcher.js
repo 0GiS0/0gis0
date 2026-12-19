@@ -2,16 +2,26 @@ const Parser = require('rss-parser');
 const fs = require('fs');
 const path = require('path');
 
-// Cache file used to remember the last successfully fetched blog posts
-// (including their real thumbnails) so that, if a future fetch fails
-// (e.g. because the blog's RSS feed is temporarily malformed), we can
-// fall back to real, recent content instead of fake placeholder data.
+// Caches of the last successfully fetched content (blog posts with their real
+// thumbnails, and YouTube videos). They are only written after a live fetch
+// returns usable items, so a failed or empty fetch never overwrites them.
 const BLOG_POSTS_CACHE_FILE = path.join(__dirname, 'last-known-posts.json');
-
-// Same idea, but for YouTube videos: if the YouTube RSS feed fetch fails,
-// fall back to the last successfully fetched real videos instead of
-// unrelated hardcoded placeholder content.
 const VIDEOS_CACHE_FILE = path.join(__dirname, 'last-known-videos.json');
+
+// An item is usable only when it has the fields the README needs.
+function isUsableItem(item) {
+  return Boolean(item) &&
+    typeof item.title === 'string' && item.title.trim() !== '' &&
+    typeof item.link === 'string' &&
+    URL.canParse(item.link) && ['https:', 'http:'].includes(new URL(item.link).protocol);
+}
+
+function usableItems(feed) {
+  return feed && Array.isArray(feed.items)
+    ? feed.items.filter(item => isUsableItem(item) &&
+      typeof item.pubDate === 'string' && Number.isFinite(Date.parse(item.pubDate)))
+    : [];
+}
 
 // Checks whether a URL points to a WordPress emoji image (typically hosted
 // on s.w.org's CDN) so that such images can be excluded when looking for a
@@ -37,7 +47,9 @@ function isEmojiImageUrl(url) {
 }
 
 class ContentFetcher {
-  constructor() {
+  constructor({ readCache = true, writeCache = true } = {}) {
+    this.readCache = readCache;
+    this.writeCache = writeCache;
     this.parser = new Parser({
       customFields: {
         item: [
@@ -89,50 +101,46 @@ class ContentFetcher {
     }
   }
 
-  loadCachedBlogPosts() {
+  // Returns cached items only when the file holds a non-empty array of usable
+  // items. Malformed or empty caches are ignored, never treated as valid data.
+  readCacheFile(file, label) {
+    if (!this.readCache || !fs.existsSync(file)) {
+      return null;
+    }
     try {
-      if (fs.existsSync(BLOG_POSTS_CACHE_FILE)) {
-        const cached = JSON.parse(fs.readFileSync(BLOG_POSTS_CACHE_FILE, 'utf8'));
-        if (Array.isArray(cached) && cached.length > 0) {
-          console.log('Using cached blog posts from last successful fetch');
-          return cached;
-        }
+      const cached = JSON.parse(fs.readFileSync(file, 'utf8'));
+      if (Array.isArray(cached) && cached.length > 0 && cached.every(isUsableItem)) {
+        return cached;
       }
+      console.log(`Ignoring malformed or empty cache of ${label}`);
     } catch (error) {
-      console.log(`Could not read cached blog posts: ${error.message}`);
+      console.log(`Could not read cache of ${label}: ${error.message}`);
     }
     return null;
   }
 
-  saveCachedBlogPosts(posts) {
-    try {
-      fs.writeFileSync(BLOG_POSTS_CACHE_FILE, JSON.stringify(posts, null, 2), 'utf8');
-    } catch (error) {
-      console.log(`Could not save cached blog posts: ${error.message}`);
+  // Writes through a temporary file so an interrupted write cannot leave a
+  // truncated cache. Failures propagate: a cache we cannot update is an error.
+  writeCacheFile(file, items, label) {
+    if (!this.writeCache) {
+      return;
     }
+    const tmpFile = `${file}.${process.pid}.tmp`;
+    try {
+      fs.writeFileSync(tmpFile, JSON.stringify(items, null, 2), 'utf8');
+      fs.renameSync(tmpFile, file);
+    } finally {
+      fs.rmSync(tmpFile, { force: true });
+    }
+    console.log(`Saved cache of ${label}`);
   }
 
-  loadCachedVideos() {
-    try {
-      if (fs.existsSync(VIDEOS_CACHE_FILE)) {
-        const cached = JSON.parse(fs.readFileSync(VIDEOS_CACHE_FILE, 'utf8'));
-        if (Array.isArray(cached) && cached.length > 0) {
-          console.log('Using cached YouTube videos from last successful fetch');
-          return cached;
-        }
-      }
-    } catch (error) {
-      console.log(`Could not read cached videos: ${error.message}`);
-    }
-    return null;
-  }
-
-  saveCachedVideos(videos) {
-    try {
-      fs.writeFileSync(VIDEOS_CACHE_FILE, JSON.stringify(videos, null, 2), 'utf8');
-    } catch (error) {
-      console.log(`Could not save cached videos: ${error.message}`);
-    }
+  // Describes a result that did not come from a live feed.
+  degradedResult(file, label, reason) {
+    const cached = this.readCacheFile(file, label);
+    return cached
+      ? { items: cached, source: 'cache', reason }
+      : { items: null, source: 'none', reason };
   }
 
   extractVideoId(url) {
@@ -245,13 +253,17 @@ class ContentFetcher {
   }
 
   async getYouTubeVideos(channelId = '@returngis', limit = 3) {
+    let videos;
     try {
-      // YouTube RSS feed URL
       const rssUrl = `https://www.youtube.com/feeds/videos.xml?channel_id=UC140iBrEZbOtvxWsJ-Tb0lQ`;
       console.log('Fetching YouTube videos...');
       
       const feed = await this.parser.parseURL(rssUrl);
-      const videos = feed.items.slice(0, limit).map(item => {
+      const items = usableItems(feed).slice(0, limit);
+      if (items.length === 0) {
+        throw new Error(`no usable items in ${rssUrl}`);
+      }
+      videos = items.map(item => {
         // Extract video ID: prioritize yt:videoId field from RSS feed, fallback to URL extraction
         const videoId = item['yt:videoId'] || this.extractVideoId(item.link);
         // Use mqdefault as it works for both regular videos and shorts
@@ -277,52 +289,17 @@ class ContentFetcher {
       });
       
       console.log(`Found ${videos.length} YouTube videos`);
-      this.saveCachedVideos(videos);
-      return videos;
     } catch (error) {
       console.error('Error fetching YouTube videos:', error.message);
-      // Prefer real videos from the last successful fetch over hardcoded
-      // placeholder content, so the README never shows videos that aren't mine.
-      const cachedVideos = this.loadCachedVideos();
-      if (cachedVideos) {
-        return cachedVideos;
-      }
-      // Return fallback content only when no cache is available either
-      return this.getFallbackVideos();
+      return this.degradedResult(VIDEOS_CACHE_FILE, 'YouTube videos', error.message);
     }
-  }
-
-  getFallbackVideos() {
-    // Real videos of mine (not placeholder/unrelated content), used only when
-    // both the live fetch and the cache of last-known videos are unavailable.
-    // No publishDate on purpose: these aren't necessarily the latest uploads,
-    // so generateVideoSection() labels this section "vídeos populares" instead.
-    return [
-      {
-        title: "Adiós al 'en mi máquina funciona': domina Dev Containers 💻",
-        link: "https://youtu.be/DkKs29etRis",
-        description: "Todo lo que necesitas saber sobre Dev Containers",
-        thumbnail: "https://img.youtube.com/vi/DkKs29etRis/mqdefault.jpg",
-        isFallback: true
-      },
-      {
-        title: "Organiza tu VS Code con Perfiles | Todo lo que necesitas saber",
-        link: "https://youtu.be/u3T-qe7nWoE",
-        description: "Cómo organizar Visual Studio Code con perfiles",
-        thumbnail: "https://img.youtube.com/vi/u3T-qe7nWoE/mqdefault.jpg",
-        isFallback: true
-      },
-      {
-        title: "¿Qué son los contenedores? Docker desde cero para principiantes",
-        link: "https://youtu.be/SpMdQRGGwRE",
-        description: "Introducción a los contenedores con Docker",
-        thumbnail: "https://img.youtube.com/vi/SpMdQRGGwRE/mqdefault.jpg",
-        isFallback: true
-      }
-    ];
+    this.writeCacheFile(VIDEOS_CACHE_FILE, videos, 'YouTube videos');
+    return { items: videos, source: 'live', reason: null };
   }
 
   async getBlogPosts(blogUrl = 'https://www.returngis.net', limit = 3) {
+    let livePosts = null;
+    let lastError = 'No valid RSS feed found';
     try {
       // Try common RSS feed URLs
       const rssUrls = [
@@ -337,7 +314,11 @@ class ContentFetcher {
       for (const rssUrl of rssUrls) {
         try {
           const feed = await this.fetchAndParseFeed(rssUrl);
-          const posts = await Promise.all(feed.items.slice(0, limit).map(async (item) => {
+          const items = usableItems(feed).slice(0, limit);
+          if (items.length === 0) {
+            throw new Error(`no usable items in ${rssUrl}`);
+          }
+          const posts = await Promise.all(items.map(async (item) => {
             // Use the specialized WordPress image extraction method
             let thumbnail = await this.extractWordPressImage(item);
             
@@ -412,51 +393,23 @@ class ContentFetcher {
           }));
           
           console.log(`Found ${posts.length} blog posts from ${rssUrl}`);
-          this.saveCachedBlogPosts(posts);
-          return posts;
+          livePosts = posts;
+          break;
         } catch (e) {
+          lastError = e.message;
           console.log(`Failed to fetch from ${rssUrl}: ${e.message}`);
         }
       }
-      
-      throw new Error('No valid RSS feed found');
+
+      if (!livePosts) {
+        throw new Error(lastError);
+      }
     } catch (error) {
       console.error('Error fetching blog posts:', error.message);
-      // Prefer real posts (with real thumbnails) from the last successful
-      // fetch over hardcoded fake content, so images are never broken.
-      const cachedPosts = this.loadCachedBlogPosts();
-      if (cachedPosts) {
-        return cachedPosts;
-      }
-      // Return fallback content when no cache is available either
-      return this.getFallbackPosts();
+      return this.degradedResult(BLOG_POSTS_CACHE_FILE, 'blog posts', error.message);
     }
-  }
-
-  getFallbackPosts() {
-    return [
-      {
-        title: "Automatización CI/CD con GitHub Actions y Azure DevOps",
-        link: "https://www.returngis.net",
-        publishDate: "12 de diciembre de 2024",
-        description: "Cómo implementar pipelines eficientes para tus proyectos con las mejores prácticas de la industria.",
-        thumbnail: "https://placehold.co/600x400/339933/ffffff?text=CI%2FCD+Automation"
-      },
-      {
-        title: "Microservicios en Azure: Arquitectura y mejores prácticas",
-        link: "https://www.returngis.net",
-        publishDate: "5 de diciembre de 2024",
-        description: "Diseña sistemas escalables y resilientes en la nube con patrones modernos de arquitectura.",
-        thumbnail: "https://placehold.co/600x400/0078d4/ffffff?text=Azure+Microservices"
-      },
-      {
-        title: "Monitoreo y observabilidad en aplicaciones modernas",
-        link: "https://www.returngis.net",
-        publishDate: "28 de noviembre de 2024",
-        description: "Herramientas y técnicas para mantener tus aplicaciones saludables y monitoreadas.",
-        thumbnail: "https://placehold.co/600x400/ff6b35/ffffff?text=Monitoring+%26+Observability"
-      }
-    ];
+    this.writeCacheFile(BLOG_POSTS_CACHE_FILE, livePosts, 'blog posts');
+    return { items: livePosts, source: 'live', reason: null };
   }
 
   generateVideoSection(videos) {
@@ -464,9 +417,7 @@ class ContentFetcher {
       return '<!-- No hay vídeos disponibles -->';
     }
 
-    const usingFallback = videos.every(video => video.isFallback);
-    const heading = usingFallback ? 'Vídeos populares en YouTube' : 'Mis últimos vídeos en YouTube';
-    let section = `\n## 🎥 ${heading}\n\n`;
+    let section = '\n## 🎥 Mis últimos vídeos en YouTube\n\n';
     section += '<div align="center">\n\n';
     section += '<table>\n<tr>\n';
 

@@ -21,6 +21,7 @@
 ### 🔔 ¡Nuevo contenido cada miércoles! Suscríbete para no perdértelo
 
 </div>
+<!-- youtube-section:start -->
 
 ## 🎥 Mis últimos vídeos en YouTube
 
@@ -62,7 +63,9 @@
 
 </div>
 
+<!-- youtube-section:end -->
 ---
+<!-- blog-section:start -->
 
 ## 📝 Mis últimos artículos en el blog
 
@@ -104,6 +107,7 @@
 
 </div>
 
+<!-- blog-section:end -->
 ---
 
 ## 🤔 ¿Quién soy?

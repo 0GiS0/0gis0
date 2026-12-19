@@ -6,7 +6,9 @@
   "main": "src/update-readme.js",
   "scripts": {
     "start": "node src/update-readme.js",
-    "test": "node src/test-feeds.js"
+    "preview": "node src/update-readme.js --preview",
+    "test": "node --test test/*.test.js",
+    "test:feeds": "node src/test-feeds.js"
   },
   "keywords": [
     "github-profile",
@@ -23,7 +25,7 @@
   },
   "homepage": "https://github.com/0GiS0/0gis0#readme",
   "engines": {
-    "node": ">=18"
+    "node": ">=24"
   },
   "dependencies": {
     "rss-parser": "^3.13.0",
