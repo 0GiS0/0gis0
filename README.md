@@ -30,6 +30,15 @@
 <table>
 <tr>
 <td align="center" width="33%">
+<a href="https://www.youtube.com/watch?v=3BAlR2R_Zzs">
+<img src="https://img.youtube.com/vi/3BAlR2R_Zzs/mqdefault.jpg" alt="¿Adiós a tu entorno local? Prueba GitHub Copilot Computer Use" width="280"/>
+</a>
+<br/>
+<a href="https://www.youtube.com/watch?v=3BAlR2R_Zzs"><strong>¿Adiós a tu entorno local? Prueba GitHub Copilot Computer Use</strong></a>
+<br/>
+<sub>📅 23 de diciembre de 2026</sub>
+</td>
+<td align="center" width="33%">
 <a href="https://www.youtube.com/watch?v=qbl-dhYA-sk">
 <img src="https://img.youtube.com/vi/qbl-dhYA-sk/mqdefault.jpg" alt="Así compruebo que mis skills funcionan: GitHub Copilot Evals" width="280"/>
 </a>
@@ -46,15 +55,6 @@
 <a href="https://www.youtube.com/watch?v=rG69bWsIL10"><strong>Adiós al código sin documentar: así uso Archify con mis agentes</strong></a>
 <br/>
 <sub>📅 9 de diciembre de 2026</sub>
-</td>
-<td align="center" width="33%">
-<a href="https://www.youtube.com/shorts/uJeErICDQL4">
-<img src="https://img.youtube.com/vi/uJeErICDQL4/mqdefault.jpg" alt="¡Por fin! WhatsApp ya deja programar mensajes #shorts" width="280"/>
-</a>
-<br/>
-<a href="https://www.youtube.com/shorts/uJeErICDQL4"><strong>¡Por fin! WhatsApp ya deja programar mensajes #shorts</strong></a>
-<br/>
-<sub>📅 4 de diciembre de 2026</sub>
 </td>
 </tr>
 </table>

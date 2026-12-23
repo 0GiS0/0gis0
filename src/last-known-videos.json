@@ -1,5 +1,13 @@
 [
   {
+    "title": "¿Adiós a tu entorno local? Prueba GitHub Copilot Computer Use",
+    "link": "https://www.youtube.com/watch?v=3BAlR2R_Zzs",
+    "publishDate": "23 de diciembre de 2026",
+    "description": "",
+    "thumbnail": "https://img.youtube.com/vi/3BAlR2R_Zzs/mqdefault.jpg",
+    "isShort": false
+  },
+  {
     "title": "Así compruebo que mis skills funcionan: GitHub Copilot Evals",
     "link": "https://www.youtube.com/watch?v=qbl-dhYA-sk",
     "publishDate": "16 de diciembre de 2026",
@@ -14,13 +22,5 @@
     "description": "",
     "thumbnail": "https://img.youtube.com/vi/rG69bWsIL10/mqdefault.jpg",
     "isShort": false
-  },
-  {
-    "title": "¡Por fin! WhatsApp ya deja programar mensajes #shorts",
-    "link": "https://www.youtube.com/shorts/uJeErICDQL4",
-    "publishDate": "4 de diciembre de 2026",
-    "description": "",
-    "thumbnail": "https://img.youtube.com/vi/uJeErICDQL4/mqdefault.jpg",
-    "isShort": true
   }
 ]
