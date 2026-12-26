@@ -30,6 +30,15 @@
 <table>
 <tr>
 <td align="center" width="33%">
+<a href="https://www.youtube.com/shorts/eNj0W_TQFnI">
+<img src="https://img.youtube.com/vi/eNj0W_TQFnI/mqdefault.jpg" alt="Repos sin documentación: mi agente me pinta la arquitectura 🗺️ (Archify)" width="280"/>
+</a>
+<br/>
+<a href="https://www.youtube.com/shorts/eNj0W_TQFnI"><strong>Repos sin documentación: mi agente me pinta la arquitectura 🗺️ (Archify)</strong></a>
+<br/>
+<sub>📅 26 de diciembre de 2026</sub>
+</td>
+<td align="center" width="33%">
 <a href="https://www.youtube.com/watch?v=3BAlR2R_Zzs">
 <img src="https://img.youtube.com/vi/3BAlR2R_Zzs/mqdefault.jpg" alt="¿Adiós a tu entorno local? Prueba GitHub Copilot Computer Use" width="280"/>
 </a>
@@ -46,15 +55,6 @@
 <a href="https://www.youtube.com/watch?v=qbl-dhYA-sk"><strong>Así compruebo que mis skills funcionan: GitHub Copilot Evals</strong></a>
 <br/>
 <sub>📅 16 de diciembre de 2026</sub>
-</td>
-<td align="center" width="33%">
-<a href="https://www.youtube.com/watch?v=rG69bWsIL10">
-<img src="https://img.youtube.com/vi/rG69bWsIL10/mqdefault.jpg" alt="Adiós al código sin documentar: así uso Archify con mis agentes" width="280"/>
-</a>
-<br/>
-<a href="https://www.youtube.com/watch?v=rG69bWsIL10"><strong>Adiós al código sin documentar: así uso Archify con mis agentes</strong></a>
-<br/>
-<sub>📅 9 de diciembre de 2026</sub>
 </td>
 </tr>
 </table>

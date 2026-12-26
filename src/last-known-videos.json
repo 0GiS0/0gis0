@@ -1,5 +1,13 @@
 [
   {
+    "title": "Repos sin documentación: mi agente me pinta la arquitectura 🗺️ (Archify)",
+    "link": "https://www.youtube.com/shorts/eNj0W_TQFnI",
+    "publishDate": "26 de diciembre de 2026",
+    "description": "",
+    "thumbnail": "https://img.youtube.com/vi/eNj0W_TQFnI/mqdefault.jpg",
+    "isShort": false
+  },
+  {
     "title": "¿Adiós a tu entorno local? Prueba GitHub Copilot Computer Use",
     "link": "https://www.youtube.com/watch?v=3BAlR2R_Zzs",
     "publishDate": "23 de diciembre de 2026",
@@ -13,14 +21,6 @@
     "publishDate": "16 de diciembre de 2026",
     "description": "",
     "thumbnail": "https://img.youtube.com/vi/qbl-dhYA-sk/mqdefault.jpg",
-    "isShort": false
-  },
-  {
-    "title": "Adiós al código sin documentar: así uso Archify con mis agentes",
-    "link": "https://www.youtube.com/watch?v=rG69bWsIL10",
-    "publishDate": "9 de diciembre de 2026",
-    "description": "",
-    "thumbnail": "https://img.youtube.com/vi/rG69bWsIL10/mqdefault.jpg",
     "isShort": false
   }
 ]
