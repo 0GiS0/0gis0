@@ -1,5 +1,13 @@
 [
   {
+    "title": "GitHub Copilot ya decide por ti: decision models en el CLI y el SDK",
+    "link": "https://www.youtube.com/watch?v=ottaxuDzRs0",
+    "publishDate": "30 de diciembre de 2026",
+    "description": "",
+    "thumbnail": "https://img.youtube.com/vi/ottaxuDzRs0/mqdefault.jpg",
+    "isShort": false
+  },
+  {
     "title": "Repos sin documentación: mi agente me pinta la arquitectura 🗺️ (Archify)",
     "link": "https://www.youtube.com/shorts/eNj0W_TQFnI",
     "publishDate": "26 de diciembre de 2026",
@@ -13,14 +21,6 @@
     "publishDate": "23 de diciembre de 2026",
     "description": "",
     "thumbnail": "https://img.youtube.com/vi/3BAlR2R_Zzs/mqdefault.jpg",
-    "isShort": false
-  },
-  {
-    "title": "Así compruebo que mis skills funcionan: GitHub Copilot Evals",
-    "link": "https://www.youtube.com/watch?v=qbl-dhYA-sk",
-    "publishDate": "16 de diciembre de 2026",
-    "description": "",
-    "thumbnail": "https://img.youtube.com/vi/qbl-dhYA-sk/mqdefault.jpg",
     "isShort": false
   }
 ]

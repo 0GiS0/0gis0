@@ -30,6 +30,15 @@
 <table>
 <tr>
 <td align="center" width="33%">
+<a href="https://www.youtube.com/watch?v=ottaxuDzRs0">
+<img src="https://img.youtube.com/vi/ottaxuDzRs0/mqdefault.jpg" alt="GitHub Copilot ya decide por ti: decision models en el CLI y el SDK" width="280"/>
+</a>
+<br/>
+<a href="https://www.youtube.com/watch?v=ottaxuDzRs0"><strong>GitHub Copilot ya decide por ti: decision models en el CLI y el SDK</strong></a>
+<br/>
+<sub>📅 30 de diciembre de 2026</sub>
+</td>
+<td align="center" width="33%">
 <a href="https://www.youtube.com/shorts/eNj0W_TQFnI">
 <img src="https://img.youtube.com/vi/eNj0W_TQFnI/mqdefault.jpg" alt="Repos sin documentación: mi agente me pinta la arquitectura 🗺️ (Archify)" width="280"/>
 </a>
@@ -46,15 +55,6 @@
 <a href="https://www.youtube.com/watch?v=3BAlR2R_Zzs"><strong>¿Adiós a tu entorno local? Prueba GitHub Copilot Computer Use</strong></a>
 <br/>
 <sub>📅 23 de diciembre de 2026</sub>
-</td>
-<td align="center" width="33%">
-<a href="https://www.youtube.com/watch?v=qbl-dhYA-sk">
-<img src="https://img.youtube.com/vi/qbl-dhYA-sk/mqdefault.jpg" alt="Así compruebo que mis skills funcionan: GitHub Copilot Evals" width="280"/>
-</a>
-<br/>
-<a href="https://www.youtube.com/watch?v=qbl-dhYA-sk"><strong>Así compruebo que mis skills funcionan: GitHub Copilot Evals</strong></a>
-<br/>
-<sub>📅 16 de diciembre de 2026</sub>
 </td>
 </tr>
 </table>
@@ -74,6 +74,15 @@
 <table>
 <tr>
 <td align="center" width="33%">
+<a href="https://www.returngis.net/2026/12/decision-models-en-github-copilot-ejemplos-con-el-cli-y-el-sdk/">
+<img src="https://i0.wp.com/www.returngis.net/wp-content/uploads/2026/12/Decision-models-CLI-frente-a-SDK.png?fit=1200%2C675&ssl=1" alt="Decision models en GitHub Copilot: ejemplos con el CLI y el SDK" width="280" height="158"/>
+</a>
+<br/>
+<a href="https://www.returngis.net/2026/12/decision-models-en-github-copilot-ejemplos-con-el-cli-y-el-sdk/"><strong>Decision models en GitHub Copilot: ejemplos con el CLI y el SDK</strong></a>
+<br/>
+<sub>📅 30 de diciembre de 2026</sub>
+</td>
+<td align="center" width="33%">
 <a href="https://www.returngis.net/2026/12/entornos-reproducibles-con-nix-y-flakes-sin-contenedores/">
 <img src="https://www.returngis.net/wp-content/uploads/2026/11/Entornos-reproducibles-con-Nix-y-Flakes-scaled.png" alt="Entornos reproducibles con Nix y Flakes (sin contenedores)" width="280" height="158"/>
 </a>
@@ -90,15 +99,6 @@
 <a href="https://www.returngis.net/2026/11/cambia-de-carpeta-y-deja-que-direnv-cambie-el-contexto-por-ti/"><strong>Cambia de carpeta y deja que direnv cambie el contexto por ti</strong></a>
 <br/>
 <sub>📅 20 de noviembre de 2026</sub>
-</td>
-<td align="center" width="33%">
-<a href="https://www.returngis.net/2026/11/un-agents-md-global-para-dominarlos-a-todos/">
-<img src="https://www.returngis.net/wp-content/uploads/2026/11/Un-AGENTS.md-global-para-dominarlos-a-todos-scaled.png" alt="Un AGENTS.md global para dominarlos a todos" width="280" height="158"/>
-</a>
-<br/>
-<a href="https://www.returngis.net/2026/11/un-agents-md-global-para-dominarlos-a-todos/"><strong>Un AGENTS.md global para dominarlos a todos</strong></a>
-<br/>
-<sub>📅 15 de noviembre de 2026</sub>
 </td>
 </tr>
 </table>

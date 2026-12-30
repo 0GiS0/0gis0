@@ -1,5 +1,12 @@
 [
   {
+    "title": "Decision models en GitHub Copilot: ejemplos con el CLI y el SDK",
+    "link": "https://www.returngis.net/2026/12/decision-models-en-github-copilot-ejemplos-con-el-cli-y-el-sdk/",
+    "publishDate": "30 de diciembre de 2026",
+    "description": "¡Hola, developer! 👋🏻 Desde el pasado 12 de diciembre ya podemos usar decision models en GitHub Copilot que, como ya sabes, no se utilizan para conversar sino para tomar decisiones. Como te prometí en el vídeo, aquí te dejo los ejemplos que uso, tanto con GitHub Copilot CLI como con el SDK, y lo que tarda cada uno. Qué se ha anunciado Desde el anuncio... \nLeer\nLa entrada Decision models en GitHub Copilot: ejemplos con el CLI y el SDK se publicó primero en return(GiS);.",
+    "thumbnail": "https://i0.wp.com/www.returngis.net/wp-content/uploads/2026/12/Decision-models-CLI-frente-a-SDK.png?fit=1200%2C675&ssl=1"
+  },
+  {
     "title": "Entornos reproducibles con Nix y Flakes (sin contenedores)",
     "link": "https://www.returngis.net/2026/12/entornos-reproducibles-con-nix-y-flakes-sin-contenedores/",
     "publishDate": "2 de diciembre de 2026",
@@ -12,12 +19,5 @@
     "publishDate": "20 de noviembre de 2026",
     "description": "¡Hola, developer! 👋🏻 Empecé a buscar una solución a esto por mis cuentas de GitHub. Suelo tener una terminal abierta con un proyecto personal y otra con una demo de empresa. En la segunda hago gh auth switch, preparo la demo y, cuando vuelvo a la primera, gh sigue usando la cuenta de empresa. Si además he dejado un agente trabajando en el proyecto personal,... \nLeer\nLa entrada Cambia de carpeta y deja que direnv cambie el contexto por ti se publicó primero en return(GiS);.",
     "thumbnail": "https://www.returngis.net/wp-content/uploads/2026/11/direnv-scaled.png"
-  },
-  {
-    "title": "Un AGENTS.md global para dominarlos a todos",
-    "link": "https://www.returngis.net/2026/11/un-agents-md-global-para-dominarlos-a-todos/",
-    "publishDate": "15 de noviembre de 2026",
-    "description": "¡Hola developer 👋🏻! En el vídeo No desarrolles con coding agents sin estos pasos te conté los pasos que sigo cuando trabajo con agentes. Y al final, como bonus, te enseñé el AGENTS.md que tengo a nivel de usuario, y varios me habéis pedido que lo comparta 🥲 Así que en este artículo te explico qué hace cada parte y por qué la tengo. No... \nLeer\nLa entrada Un AGENTS.md global para dominarlos a todos se publicó primero en return(GiS);.",
-    "thumbnail": "https://www.returngis.net/wp-content/uploads/2026/11/Un-AGENTS.md-global-para-dominarlos-a-todos-scaled.png"
   }
 ]
